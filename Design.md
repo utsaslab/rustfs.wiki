@@ -10,6 +10,7 @@ We want to create a [safe interface for underlying C library functions](https://
 SPDK library level. For example:
 
 ```rust
+// block-level API for writing a block to underlying NVMe SSD
 fn write() {
   unsafe {
    // calling native Rust-C SPDK bindings like program in "hello_nvme_bdev_rust"
