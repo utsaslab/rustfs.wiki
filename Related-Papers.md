@@ -2,3 +2,4 @@
 2. [Direct-FUSE](https://www.osti.gov/servlets/purl/1458703)                    
 3. [To FUSE or Not to FUSE](http://www.fsl.cs.stonybrook.edu/docs/fuse/fuse-performance-fast17.pdf)
 4. [Aerie: Flexible File-System Interfaces to Storage-Class Memory](http://pages.cs.wisc.edu/~swift/papers/eurosys14-aerie.pdf)
+5. [Multiprogramming a 64 kB Computer Safely and Efficiently](https://sing.stanford.edu/site/publications/levy17-tock.pdf)
