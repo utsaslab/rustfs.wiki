@@ -24,10 +24,10 @@ replacing last two lines with results from gen_nvme.sh
 sudo -E /home/vagrant/.cargo/bin/cargo run
 
 tail of the output:
-   Writing to the bdev
-   bdev io write completed successfully
-   Reading io
-   string buffer size without nul terminator: 14
-   Read string from bdev: Hello World!
+   Writing to the bdev <br/>
+   bdev io write completed successfully <br/>
+   Reading io <br/>
+   string buffer size without nul terminator: 14 <br/>
+   Read string from bdev: Hello World! <br/>
 
 Seems to work!
