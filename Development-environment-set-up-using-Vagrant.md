@@ -4,14 +4,28 @@ Creating the VM
 ```
 $ mkdir vagr
 $ cd vagr
-$ ../home/dmoore/spdk/scripts/vagrant/create_vbox.sh -s 512 -n 1 -v ubuntu16
+$ ../spdk/scripts/vagrant/create_vbox.sh -s 512 -n 1 -v ubuntu16
+$ cd ubuntu16
+$ vagrant ssh
+$ exit
+```
+
+Add this line to VagrantFile:
+```
+config.vm.synced_folder "/home/zeyuanhu/rustfs", "/home/vagrant/rustfs"
+```
+
+Finish the VM
+```
+$ vagrant reload
+$ vagrant ssh
 $ script -c 'sudo spdk_repo/spdk/scripts/vagrant/update.sh' update.log
 ```
 Install spdk
 ```
+$ cd spdk_repo/spdk/
 $ git submodule update --init
 $ mkdir ~/spdk_install
-$ cd spdk_repo/spdk/
 $ ./configure --prefix=~/spdk_install
 $ make
 ```
