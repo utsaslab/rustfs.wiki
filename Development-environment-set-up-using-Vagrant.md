@@ -6,8 +6,6 @@ $ mkdir vagr
 $ cd vagr
 $ ../spdk/scripts/vagrant/create_vbox.sh -s 512 -n 1 -v ubuntu16
 $ cd ubuntu16
-$ vagrant ssh
-$ exit
 ```
 
 Add this line to VagrantFile:
