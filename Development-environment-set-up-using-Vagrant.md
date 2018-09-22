@@ -30,8 +30,13 @@ $ make
 Set Environmental Variables
 ```
 $ export SPDK_INSTALL_DIR=/home/vagrant/spdk_install
+$ export SPDK_LIB_DIR=$HOME/spdk_repo/spdk
+$ export RUSTFLAGS="-C link-arg=$SPDK_LIB_DIR/build/lib/libspdk.so"
 ```
-
+Change hard coded path on line 221 in hello_nvme_bdev_rust/src/main.rs to:
+```
+        let owned_config_file = CString::new("/home/vagrant/rustfs/examples/hello_nvme_bdev/bdev.conf").unwrap();
+```
 Install Rust
 ```
 $ curl https://sh.rustup.rs -sSf | sh
