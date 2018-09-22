@@ -17,7 +17,6 @@ $ make
 Set Environmental Variables
 ```
 $ export SPDK_INSTALL_DIR=/home/vagrant/spdk_install
-$ export DPDK_INSTALL_DIR=/home/vagrant/spdk_repo/spdk/build
 ```
 
 Install Rust
