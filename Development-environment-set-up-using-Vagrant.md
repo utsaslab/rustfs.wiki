@@ -5,6 +5,7 @@ Creating the VM
 $ mkdir vagr
 $ cd vagr
 $ ../home/dmoore/spdk/scripts/vagrant/create_vbox.sh -s 512 -n 1 -v ubuntu16
+$ script -c 'sudo spdk_repo/spdk/scripts/vagrant/update.sh' update.log
 ```
 Install spdk
 ```
