@@ -9,3 +9,7 @@
 ----
 6. [NVMeDirect: A User-space I/O Framework for Application-specific Optimization on NVMe SSDs](https://www.usenix.org/system/files/conference/hotstorage16/hotstorage16_kim.pdf)
 7. [Performance  Analysis  of  NVMe  SSDs  and their  Implication  on  Real  World  Databases](https://www.cs.utah.edu/~manua/pubs/systor15.pdf)
+
+----
+8. [Noria: dynamic, partially-stateful data-flow for high-performance web applications](https://www.usenix.org/conference/osdi18/presentation/gjengset)
+9. [IX: A Protected Dataplane Operating System for High Throughput and Low Latency](https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-belay.pdf)
