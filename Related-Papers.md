@@ -8,3 +8,4 @@
 
 ----
 6. [NVMeDirect: A User-space I/O Framework for Application-specific Optimization on NVMe SSDs](https://www.usenix.org/system/files/conference/hotstorage16/hotstorage16_kim.pdf)
+7. [Performance  Analysis  of  NVMe  SSDs  and their  Implication  on  Real  World  Databases](https://www.cs.utah.edu/~manua/pubs/systor15.pdf)
