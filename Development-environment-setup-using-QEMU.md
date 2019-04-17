@@ -36,6 +36,7 @@ git checkout v18.07
 git submodule update --init
 ./configure --prefix=/home/ubuntu/spdk_install
 make -j8
+make install
 ```
 
 - `sudo scripts/setup.sh` in `spdk` and run `sudo ./hello_bdev` under `spdk/examples/bdev/hello_world/`
