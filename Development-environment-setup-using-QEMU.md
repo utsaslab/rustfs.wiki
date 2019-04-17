@@ -23,6 +23,7 @@ sudo apt install build-essential
 sudo apt install libnuma-dev
 sudo apt-get install uuid-dev
 sudo apt-get install libssl-dev
+sudo apt-get install libaio-dev
 ```
 
 - Setup SPDK as follows:
