@@ -21,6 +21,7 @@ sudo apt-get update
 sudo apt install make
 sudo apt install build-essential
 sudo apt install libnuma-dev
+sudo apt-get install uuid-dev
 ```
 
 - Setup SPDK as follows:
