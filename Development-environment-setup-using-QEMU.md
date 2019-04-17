@@ -25,6 +25,7 @@ sudo apt-get install uuid-dev
 sudo apt-get install libssl-dev
 sudo apt-get install libaio-dev
 sudo apt-get install libcunit1-dev
+sudo apt install libclang1
 ```
 
 - Setup SPDK as follows:
