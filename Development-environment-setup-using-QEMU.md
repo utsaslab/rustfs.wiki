@@ -43,5 +43,5 @@ make -j8
 - Optionally, you can put `rustfs` on the physical server and share the directory with your QEMU so that you can run your code in QEMU to make sure your change doesn't crash and 
 run on the physical server to gather performance metrics. See [ref1](https://wiki.qemu.org/Documentation/9psetup) and [ref2](http://www.linux-kvm.org/page/9p_virtio) on setup directory sharing between host and guest.
 
-> We can use [mutagen](https://mutagen.io/) to synchronize files if qemu native sharing is hard to setup. The command, for example, looks like: `./mutagen create /home/zeyuanhu/share/rustfs ubuntu@localhost:4444:~/rustfs --ignore target`
+> We can use [mutagen](https://mutagen.io/) to synchronize files if qemu native sharing is hard to setup. The command, for example, looks like: `./mutagen create /home/zeyuanhu/share/rustfs ubuntu@localhost:4444:~/rustfs --ignore target --sync-mode=one-way-safe`
 
