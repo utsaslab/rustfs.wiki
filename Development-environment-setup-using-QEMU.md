@@ -1,6 +1,6 @@
 Usually, we use QEMU with simulated NVMe device to perform development work. We use `malloc0` instead of actual NVMe device in `bdev.conf` to run SPDK applications. Doing so allows multiple users to share the same physical server to perform development task.
 
-1. Setup a QEMU with customize kernel
+## Setup a QEMU with customize kernel
 
 - Create `f100M` using `dd if=/dev/urandom of=f100M bs=1048576 count=500`
 - Build kernel and make sure the following parameters are enabled in `.config`:
