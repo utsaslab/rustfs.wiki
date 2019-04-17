@@ -17,6 +17,7 @@ sudo qemu-system-x86_64 -enable-kvm -curses -m 4096 -smp 4 -redir tcp:4444::22 -
 - Install necessary packages in QEMU:
 
 ```
+sudo apt-get update
 sudo apt install make
 sudo apt install build-essential
 ```
