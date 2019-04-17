@@ -22,6 +22,7 @@ sudo apt install make
 sudo apt install build-essential
 sudo apt install libnuma-dev
 sudo apt-get install uuid-dev
+sudo apt-get install libssl-dev
 ```
 
 - Setup SPDK as follows:
