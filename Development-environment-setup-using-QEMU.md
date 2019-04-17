@@ -14,6 +14,13 @@ Usually, we use QEMU with simulated NVMe device to perform development work. We 
 sudo qemu-system-x86_64 -enable-kvm -curses -m 4096 -smp 4 -redir tcp:4444::22 -hda my-disk.img -hdb my-seed.img -drive file=f100M,if=none,id=D22 -device nvme,drive=D22,serial=foo -cpu host -kernel kbuild2/arch/x86_64/boot/bzImage -append "root=/dev/sda1"
 ```
 
+- Install necessary packages in QEMU:
+
+```
+sudo apt install make
+sudo apt install build-essential
+```
+
 - Setup SPDK as follows:
 
 ```
