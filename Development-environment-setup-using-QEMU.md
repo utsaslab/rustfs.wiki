@@ -45,3 +45,9 @@ run on the physical server to gather performance metrics. See [ref1](https://wik
 
 > We can use [mutagen](https://mutagen.io/) to synchronize files if qemu native sharing is hard to setup. The command, for example, looks like: `./mutagen create /home/zeyuanhu/share/rustfs ubuntu@localhost:4444:~/rustfs --ignore target --sync-mode=one-way-safe`
 
+- Install Rust
+
+```
+curl https://sh.rustup.rs -sSf | sh
+```
+
