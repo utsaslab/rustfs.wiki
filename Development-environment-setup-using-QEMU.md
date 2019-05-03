@@ -53,3 +53,4 @@ run on the physical server to gather performance metrics. See [ref1](https://wik
 curl https://sh.rustup.rs -sSf | sh
 ```
 
+> Note: rustup is needed to set the environment correctly. To verify you have rustup in your environment, type `rustup --version`. If you already installed rust without rustup, reinstall with `curl https://sh.rustup.rs -sSf | sh -s -- -y`. You might need to restart the terminal to update $PATH.
