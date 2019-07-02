@@ -35,6 +35,7 @@ git clone https://github.com/spdk/spdk.git
 cd spdk
 git checkout v18.07
 git submodule update --init
+sudo scripts/pkgdep.sh
 ./configure --prefix=/home/ubuntu/spdk_install
 make -j8
 make install
