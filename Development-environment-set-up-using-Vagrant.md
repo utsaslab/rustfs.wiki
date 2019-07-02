@@ -1,4 +1,4 @@
-## Doing these steps, hello_nvme_bdev_rust worked for me!
+**NOTE: Follow [Vagrant setup from SPDK official](https://spdk.io/doc/vagrant.html) for SPDK-related setup**
 
 Creating the VM
 ```
